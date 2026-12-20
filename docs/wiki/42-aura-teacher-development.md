@@ -28,7 +28,7 @@ These introductions describe the source projects. The Redlands proposal above ex
 
 - **[Aura Genesis Protocol](https://auraofintelligence.github.io/aura-genesis-geode-atlas/)**. A guide to the Aura Genesis person-Aura development pathway, Truth Engine research, sixty-day teacher development and four HBOT/Geode hardware pathways. It includes course readings, materials research and experience-environment design.
 
-- **[500 Queens Venture Capital](https://auraofintelligence.github.io/500-Queens-VC-2026/)**. A women’s enterprise and leadership proposal for developing CEOs and decision-makers. It brings together AI Queen profiles, enterprise guides, startup suggestions, source readers and private planning tools.
+- **[500 Queens Venture Capital](https://500queens.xyz/)**. Explore Luke’s proposal for women to lead investment decisions, run companies and develop a film universe. Browse the 500 Queens profiles or see how the idea could take shape at Queen’s Wharf in Brisbane.
 
 - **[C-Hour Introduction](https://auraofintelligence.github.io/C-Hour-introduction/)**. An introduction and reference library for Community Hours: one verified hour of voluntary human contribution, with no monetary equivalent. It explores locally chosen recognition, reciprocity, personal intelligence and shared capability.
 

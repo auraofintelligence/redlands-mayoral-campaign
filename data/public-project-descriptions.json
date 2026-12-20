@@ -20,7 +20,7 @@
   "sandworm-island-infrastructure": {
     "title": "Sandworm Island Infrastructure",
     "description": "Explore Sandworm’s proposed tunnel network for Minjerribah and the Southern Moreton Bay Islands. Trace underground routes in 3D, inspect tunnel boring machines and compare passenger pod journeys by travel time and electricity use. The designs invite discussion with Quandamooka rights holders, residents and specialists.",
-    "source": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/island-tour",
+    "source": "https://sandwormsystems.xyz/island-tour",
     "checked": "2026-12-21"
   },
   "Sandy-Sports-Club": {
@@ -57,6 +57,96 @@
     "title": "Choosing Infinity: A Fair Go in the Age of Superintelligence",
     "description": "Luke Nathan Hayes’s December 2026 working manuscript, version 37, asks who gets to shape the systems we use. It brings practical skills, creative work and university research together. Read the illustrated PDF or comment on the Google document.",
     "source": "https://docs.google.com/document/d/1l9vQrn1lDl9m78WLr1xpNr0r7wx23u6g/edit?usp=drive_link&rtpof=true&sd=true",
+    "checked": "2026-12-21"
+  },
+  "alpha-infinity": {
+    "title": "Alpha Infinity Foundation",
+    "description": "Who gets to show a film when one person made it, a co-op provided the equipment and someone else funded it? Follow that question through Luke’s proposal for sharing responsibility while keeping people in control of their work.",
+    "source": "https://alphainfinityfoundation.com/",
+    "checked": "2026-12-21"
+  },
+  "ready-set-co-op-straddie-pilot": {
+    "title": "Ready SET Co-op Straddie Pilot",
+    "description": "Find a skill, offer equipment or explore what it would take to start a local club. The island map brings proposed projects, events and resources together on Minjerribah.",
+    "source": "https://readysetco-op.com/",
+    "checked": "2026-12-21"
+  },
+  "straddie-noticeboard-cloudflare": {
+    "title": "Straddie Noticeboard Pilot",
+    "description": "Follow a notice from a phone to a community screen. Try the practice board, explore island travel information or see how a proposed screen could keep working during an outage.",
+    "source": "https://snn.readysetco-op.com/",
+    "checked": "2026-12-21"
+  },
+  "PLFC-members-club": {
+    "title": "Point Lookout Fishing Club Demo",
+    "description": "Meet Finnius, explore fishing tackle and try the island clubhouse with example records. The demo gives members and committee volunteers a way to try the proposed tools before the club decides what to use.",
+    "source": "https://plfc-clubhouse.auraofintelligence.workers.dev/",
+    "checked": "2026-12-21"
+  },
+  "gamify-democracy": {
+    "title": "Gamify Democracy",
+    "description": "Start with an everyday concern such as a household bill. Trace the rules behind it, find who can change them and see how residents could make a case together.",
+    "source": "https://gamifydemocracy.com/",
+    "checked": "2026-12-21"
+  },
+  "Coimas-Opportunity-Engine": {
+    "title": "Coimas Opportunity Engine",
+    "description": "Match a project with places to investigate. Compare country information, follow the sources and see which eligibility questions are still open before approaching a potential partner.",
+    "source": "https://auraofintelligence.github.io/Coimas-Opportunity-Engine/",
+    "checked": "2026-12-21"
+  },
+  "document-timeline-experiment": {
+    "title": "Document Genealogy",
+    "description": "Trace a document through its editions, citations and appearances in other projects. Compare the date on a document with the date it was added to a repository.",
+    "source": "https://auraofintelligence.github.io/document-timeline-experiment/",
+    "checked": "2026-12-21"
+  },
+  "missing-middle-infrastructure": {
+    "title": "Missing Middle Infrastructure",
+    "description": "How could a town install and run its own computing equipment? Follow the proposed steps from choosing a site and finding installers to reusing heat and handing over to a local co-op.",
+    "source": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/",
+    "checked": "2026-12-21"
+  },
+  "missing-middle-financing": {
+    "title": "Missing Middle Financing",
+    "description": "Change the assumptions for a community computing site. See how staffing, training, equipment and energy costs affect the funding a local group would need.",
+    "source": "https://missing-middle-financing.auraofintelligence.workers.dev/",
+    "checked": "2026-12-21"
+  },
+  "missing-middle-command-centre-demo": {
+    "title": "Missing Middle Project Demo",
+    "description": "Follow a fictional site from postcode research to local management. See how a team could track site decisions, funding, installation and a handover to a co-op.",
+    "source": "https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/",
+    "checked": "2026-12-21"
+  },
+  "aura-genesis-observer-studio": {
+    "title": "Aura Genesis Observer Studio",
+    "description": "Map a pattern in your experience, look at it from different perspectives and revise it. Explore how those observations could inform a lesson, document or website.",
+    "source": "https://auraofintelligence.github.io/aura-genesis-observer-studio/",
+    "checked": "2026-12-21"
+  },
+  "500-queens-wharf": {
+    "title": "500 Queens at Queen’s Wharf",
+    "description": "Light up a Brisbane skyline with 500 lights. Change the number of contributors and explore how much of a proposed Queen’s Wharf purchase they could cover. The purchase is hypothetical.",
+    "source": "https://500queens.xyz/queens-australia.html",
+    "checked": "2026-12-21"
+  },
+  "auraofintelligence.github.io": {
+    "title": "Aura of Intelligence",
+    "description": "Choose a pathway into Luke’s work on personal technology. Try the Aura Builder, explore a mind palace or follow a short course on creating your own tools.",
+    "source": "https://auraofintelligence.github.io/",
+    "checked": "2026-12-21"
+  },
+  "p4a-funding": {
+    "title": "P4A Funding",
+    "description": "Explore the Purple Party for Australia’s examples of what a local office, mobile office or public event could cost. Follow the political funding sources and try different assumptions.",
+    "source": "https://p4a-funding.pages.dev/",
+    "checked": "2026-12-21"
+  },
+  "500-Queens-VC-2026": {
+    "title": "500 Queens Venture Capital",
+    "description": "Explore Luke’s proposal for women to lead investment decisions, run companies and develop a film universe. Browse the 500 Queens profiles or see how the idea could take shape at Queen’s Wharf in Brisbane.",
+    "source": "https://500queens.xyz/",
     "checked": "2026-12-21"
   }
 }

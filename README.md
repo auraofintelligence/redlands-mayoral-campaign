@@ -18,6 +18,8 @@ The [Strange But True Public Source Licence](LICENCE.md) reserves commercial and
 
 ## December 2026
 
+The [Alpha Infinity Foundation](https://alphainfinityfoundation.com/) proposal, the 500 Queens Wharf concept, the Straddie pilot and the noticeboard are featured on the [Projects page](https://auraofintelligence.github.io/redlands-mayoral-campaign/projects.html). The December filter shows catalogue additions, including new editions of earlier work.
+
 Read the [independent guide to Council operations](https://auraofintelligence.github.io/Redlands_draft_ES2026-2031/council-review.html), the [dated count update](https://auraofintelligence.github.io/redlands-mayoral-campaign/reporting.html) and the [December additions](https://auraofintelligence.github.io/redlands-mayoral-campaign/projects.html?edition=december#browse). [Choosing Infinity, version 37](https://auraofintelligence.github.io/redlands-mayoral-campaign/#manuscript) has a covered PDF and a separate Google document for comments.
 
 ## Explore the site
@@ -26,7 +28,7 @@ Read the [independent guide to Council operations](https://auraofintelligence.gi
 | --- | --- |
 | [Home](https://auraofintelligence.github.io/redlands-mayoral-campaign/) | Luke's portrait, local photography, featured projects, the Redlands dashboard and album artwork |
 | [Redlands questions](https://auraofintelligence.github.io/redlands-mayoral-campaign/ideas.html) | 52 open questions across 11 topics, searchable introductions, project imagery, Wiki detail and invitations to add questions or experience |
-| [Projects](https://auraofintelligence.github.io/redlands-mayoral-campaign/projects.html) | 119 selected projects across 23 subjects, beginning with Redlands information and local community work, followed by wider systems and ideas |
+| [Projects](https://auraofintelligence.github.io/redlands-mayoral-campaign/projects.html) | 133 selected projects across 23 subjects, beginning with Redlands information and local community work, followed by wider systems and ideas |
 | [Explore P4A](https://auraofintelligence.github.io/redlands-mayoral-campaign/p4a.html) | P4A website, committees and inquiries, public membership preview, Oceania Lab and Native Nations of the World |
 | [GitHub Wiki](https://github.com/auraofintelligence/redlands-mayoral-campaign/wiki/Home) | 52 introduced ideas, a first-visit guide, words and names, practical examples, council responsibilities, related projects and source references |
 | [About Luke](https://auraofintelligence.github.io/redlands-mayoral-campaign/about.html) | Background and links to the Open Record, work history, Project Atlas and Strange But True |
@@ -59,7 +61,7 @@ The [P4A onboarding and governance matrix](https://github.com/auraofintelligence
 
 The dedicated [Explore P4A](https://auraofintelligence.github.io/redlands-mayoral-campaign/p4a.html) page was introduced on 11 November and expanded to include Oceania and Native Nations. It distinguishes the public membership preview from real applications. The membership site's Local nodes already links back to Redlands Civic Lab and Strange But True. The next proposed onboarding bridge is a contextual direct link to the existing membership guide, tracked by the matrix; this README does not activate it in the website.
 
-Redlands Civic Lab's 52 questions and 119 selected projects provide locally grounded starting points for research, public evidence and independent collaboration. They are not a council programme or political campaign platform. Related projects keep their own owner, source status, licensing, decision-makers and jurisdiction. Participation, commercial enquiries and prospective P4A membership remain separate.
+Redlands Civic Lab's 52 questions and 133 selected projects provide locally grounded starting points for research, public evidence and independent collaboration. They are not a council programme or political campaign platform. Related projects keep their own owner, source status, licensing, decision-makers and jurisdiction. Participation, commercial enquiries and prospective P4A membership remain separate.
 
 ## Redlands sovereign capacity
 

@@ -19,3 +19,28 @@
 #browse,#manuscript,#count,#council{scroll-margin-top:70px}
 @media(max-width:850px){.civic-update,.book-feature{grid-template-columns:1fr}.book-feature figure{max-width:240px}.catalogue-intro{gap:15px 22px}.book-feature h2{font-size:2.2rem}}
 @media print{.count-update{background:white;color:black}.catalogue-intro{display:none}}
+.visual-hero.catalogue-hero{min-height:0}
+.catalogue-hero .hero-copy{padding:38px 0 34px}
+.catalogue-hero h1{font-size:clamp(2.2rem,5vw,4rem)}
+.catalogue-hero .lead{margin:10px 0 0}
+#browse{padding-top:26px}
+.project-spotlights,.chapter-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:24px}
+.project-spotlights a,.chapter-links a{background:var(--panel);color:var(--white);border:1px solid var(--line);border-radius:14px;text-decoration:none;overflow:hidden;font-weight:700}
+.project-spotlights a:hover,.chapter-links a:hover{border-color:var(--gold);color:var(--gold)}
+.project-spotlights img{width:100%;height:clamp(110px,12vw,174px);object-fit:cover;display:block;background:var(--deep)}
+.project-spotlights a:first-child img,.project-spotlights a:nth-child(3) img{object-fit:contain;background:#fff}
+.project-spotlights span,.chapter-links a{display:block;padding:13px 15px;line-height:1.35}
+.chapter-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.chapter-links a{font-size:1rem;color:var(--gold)}
+.subject-index{margin:14px 0}
+.subject-index summary{color:var(--gold);cursor:pointer;font-weight:700}
+.project-spotlights[hidden],.subject-index[hidden]{display:none}
+.matched-projects .project-card[data-key="alpha-infinity"]{order:-2}
+.matched-projects .project-card[data-key="500-queens-wharf"]{order:-1}
+@media(max-width:760px){
+ .project-spotlights{grid-template-columns:1fr 1fr;gap:10px}
+ .project-spotlights span{font-size:.9rem;padding:10px}
+ .chapter-links{grid-template-columns:1fr}
+ .catalogue-hero .hero-copy{padding:24px 0}
+ #browse{padding-top:16px}
+}

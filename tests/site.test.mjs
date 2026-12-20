@@ -71,8 +71,8 @@ test('public copy has no em dashes, exposed campaign email or tracking scripts',
 test('all visual projects have reviewed descriptions and existing credited rasters, with private notes excluded',async()=>{
  const content=JSON.parse(await read('data/visual-content.json')),images=JSON.parse(await read('data/project-images.json'));
  const excluded=JSON.parse(await read('data/public-project-exclusions.json')).excludedRepos;
- const projects=content.groups.flatMap(g=>g.projects);assert.equal(projects.length,119);assert.equal(content.options.length,52);
- assert.equal(new Set(projects.map(p=>p.repoName)).size,119);
+ const projects=content.groups.flatMap(g=>g.projects);assert.equal(projects.length,133);assert.equal(content.options.length,52);
+ assert.equal(new Set(projects.map(p=>p.repoName)).size,133);
  for(const repo of ['straddie-twins','straddie-digital-twin-explainer'])assert.ok(projects.some(p=>p.repoName===repo));
  for(const repo of excluded){assert.ok(!projects.some(p=>p.repoName===repo));for(const p of projects)assert.ok(!p.adjacentProjects.some(a=>a.repoName===repo));}
  for(const p of projects)assert.ok(!excluded.includes(p.repoName));
@@ -224,8 +224,15 @@ test('music broadcasting resources request evidenced track-level logs without cl
 test('December projects, manuscript options and the dated count are discoverable', async()=>{
  const home=await read('dist/index.html'),projects=await read('dist/projects.html');
  const book=await read('dist/projects/choosing-infinity-v37.html');
- assert.equal((projects.match(/data-recent="true"/g)||[]).length,8);
+ assert.equal((projects.match(/data-recent="true"/g)||[]).length,22);
  assert.ok(projects.includes('id="recent-projects"'));
+ for(const file of [home,projects])assert.match(file,/href="projects\/alpha-infinity.html"/);
+ const foundation=await read('dist/projects/alpha-infinity.html');
+ for(const chapter of ['','permissions.html','ownership.html','projects.html','foundation.html']){
+  assert.ok(foundation.includes('href="https://alphainfinityfoundation.com/'+chapter+'"'));
+ }
+ assert.match(await read('dist/projects/missing-middle-command-centre-demo.html'),/https:\/\/missing-middle-command-centre-demo\.auraofintelligence\.workers\.dev\//);
+ assert.doesNotMatch(projects,/missing-middle-command-centre\.auraofintelligence\.workers\.dev|redlands-mayoral-command-centre|aura-private-launcher/i);
  for(const html of [home,book]){
   assert.match(html,/downloads\/choosing-infinity-v37\.pdf/);
   assert.match(html,/docs\.google\.com\/document\/d\/1l9vQrn1lDl9m78WLr1xpNr0r7wx23u6g/);

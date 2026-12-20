@@ -2,9 +2,9 @@
   "checkedOn": "2026-11-09",
   "destinations": {
     "500-queens-vc-2026": {
-      "url": "https://auraofintelligence.github.io/500-Queens-VC-2026/",
+      "url": "https://500queens.xyz/",
       "kind": "website",
-      "verifiedBy": "Project Atlas published-page catalogue"
+      "verifiedBy": "Live custom domain checked on 21 December 2026"
     },
     "7-mile-admin-prep": {
       "url": "https://auraofintelligence.github.io/7-mile-admin-prep/",
@@ -624,9 +624,9 @@
       "verifiedBy": "Project README and live public page, 21 December 2026"
     },
     "sandworm-island-infrastructure": {
-      "url": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/island-tour",
+      "url": "https://sandwormsystems.xyz/island-tour",
       "kind": "website",
-      "verifiedBy": "Project README and live public page, 21 December 2026"
+      "verifiedBy": "Live custom domain checked on 21 December 2026"
     },
     "sandy-sports-club": {
       "url": "https://sandysportsclub.com/",
@@ -658,6 +658,90 @@
       "kind": "document",
       "label": "Read and comment in Google Docs",
       "verifiedBy": "Version 37 title page and Drive permissions, 21 December 2026"
+    },
+    "alpha-infinity": {
+      "url": "https://alphainfinityfoundation.com/",
+      "kind": "website",
+      "label": "Read the eight chapters",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "ready-set-co-op-straddie-pilot": {
+      "url": "https://readysetco-op.com/",
+      "kind": "website",
+      "label": "Explore the Straddie pilot",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "straddie-noticeboard-cloudflare": {
+      "url": "https://snn.readysetco-op.com/",
+      "kind": "website",
+      "label": "Try the public noticeboard",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "plfc-members-club": {
+      "url": "https://plfc-clubhouse.auraofintelligence.workers.dev/",
+      "kind": "website",
+      "label": "Visit the demonstration",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "gamify-democracy": {
+      "url": "https://gamifydemocracy.com/",
+      "kind": "website",
+      "label": "Explore Gamify Democracy",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "coimas-opportunity-engine": {
+      "url": "https://auraofintelligence.github.io/Coimas-Opportunity-Engine/",
+      "kind": "website",
+      "label": "Explore the opportunity map",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "document-timeline-experiment": {
+      "url": "https://auraofintelligence.github.io/document-timeline-experiment/",
+      "kind": "website",
+      "label": "Trace the documents",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "missing-middle-infrastructure": {
+      "url": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/",
+      "kind": "website",
+      "label": "Explore the proposed delivery model",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "missing-middle-financing": {
+      "url": "https://missing-middle-financing.auraofintelligence.workers.dev/",
+      "kind": "website",
+      "label": "Try the financial model",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "missing-middle-command-centre-demo": {
+      "url": "https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/",
+      "kind": "website",
+      "label": "Open the fictional example",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "aura-genesis-observer-studio": {
+      "url": "https://auraofintelligence.github.io/aura-genesis-observer-studio/",
+      "kind": "website",
+      "label": "Open the studio",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "500-queens-wharf": {
+      "url": "https://500queens.xyz/queens-australia.html",
+      "kind": "website",
+      "label": "Try Light the Wharf",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "auraofintelligence.github.io": {
+      "url": "https://auraofintelligence.github.io/",
+      "kind": "website",
+      "label": "Explore the pathways",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
+    },
+    "p4a-funding": {
+      "url": "https://p4a-funding.pages.dev/",
+      "kind": "website",
+      "label": "Open the funding examples",
+      "verifiedBy": "Project introduction and live page checked on 21 December 2026"
     }
   }
 }

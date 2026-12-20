@@ -4,11 +4,13 @@ const recentProjects=document.querySelector('#recent-projects');
 function filterVisualProjects(){
   const q=(projectSearch?.value||'').trim().toLowerCase(),topic=projectTopic?.value||'';let total=0;
   document.querySelectorAll('[data-visual-project]').forEach(card=>{
-    const match=(!recentProjects?.checked||card.dataset.recent==='true')&&(!q||card.textContent.toLowerCase().includes(q))&&(!topic||card.dataset.subject===topic);
+    const match=(!recentProjects?.checked||card.dataset.recent==='true')&&(!q||(card.textContent+' '+card.dataset.key).toLowerCase().replace(/[’‘]/g,"'").includes(q.replace(/[’‘]/g,"'")))&&(!topic||card.dataset.subject===topic);
     card.hidden=!match;
     if(match)total++;
   });
-  const jumps=document.querySelector('.subject-jumps');
+  const jumps=document.querySelector('.subject-index');
+  const shelf=document.querySelector('.project-spotlights');
+  if(shelf)shelf.hidden=Boolean(q||topic||recentProjects?.checked);
   if(jumps)jumps.hidden=Boolean(q||topic||recentProjects?.checked);
   document.querySelector('#project-results')?.classList.toggle('matched-projects',Boolean(q||recentProjects?.checked));
   document.querySelectorAll('[data-project-section]').forEach(section=>section.hidden=![...section.querySelectorAll('[data-visual-project]')].some(card=>!card.hidden));
@@ -24,6 +26,7 @@ document.querySelector('#visual-project-reset')?.addEventListener('click',()=>{
 });
 if(projectSearch){
   const params=new URLSearchParams(location.search),topic=params.get('subject');
+  projectSearch.value=params.get('q')||'';
   if(topic&&[...projectTopic.options].some(o=>o.value===topic))projectTopic.value=topic;
   recentProjects.checked=params.get('edition')==='december';
   filterVisualProjects();

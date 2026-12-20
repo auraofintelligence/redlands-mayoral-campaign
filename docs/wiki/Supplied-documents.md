@@ -138,7 +138,7 @@ Related public reading: [Aura Genesis Protocol](https://auraofintelligence.githu
 
 Original source title: queens-planning.pdf
 
-Related public reading: [500 Queens Venture Capital](https://auraofintelligence.github.io/500-Queens-VC-2026/) · [Queens Venture](https://auraofintelligence.github.io/Queens_Venture/).
+Related public reading: [500 Queens Venture Capital](https://500queens.xyz/) · [Queens Venture](https://auraofintelligence.github.io/Queens_Venture/).
 
 ## Document 18
 

@@ -101,6 +101,20 @@
           "description": "Explore a digital clubhouse for a proposed three-town sports club on Minjerribah. Browse mixed beach volleyball, other sports and possible venues. The club, its membership and the illustrated facilities are still proposals.",
           "added": "2026-12-21",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC12",
+          "repoName": "PLFC-members-club",
+          "title": "Point Lookout Fishing Club Demo",
+          "url": "https://plfc-clubhouse.auraofintelligence.workers.dev/",
+          "description": "Meet Finnius, explore fishing tackle and try the island clubhouse with example records. The demo gives members and committee volunteers a way to try the proposed tools before the club decides what to use.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "plfc-community-platform",
+              "reason": "The earlier platform outlines the membership, competition and committee work behind the demo."
+            }
+          ]
         }
       ]
     },
@@ -236,6 +250,20 @@
           "url": "https://github.com/auraofintelligence/C-Hour-introduction",
           "description": "An introduction and reference library for Community Hours: one verified hour of voluntary human contribution, with no monetary equivalent. It explores locally chosen recognition, reciprocity, personal intelligence and shared capability.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC10",
+          "repoName": "ready-set-co-op-straddie-pilot",
+          "title": "Ready SET Co-op Straddie Pilot",
+          "url": "https://readysetco-op.com/",
+          "description": "Find a skill, offer equipment or explore what it would take to start a local club. The island map brings proposed projects, events and resources together on Minjerribah.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "ready-set-co-op-trust-hub",
+              "reason": "The Trust Hub describes a proposed shared space. The pilot lets people explore ways to take part across the island."
+            }
+          ]
         }
       ]
     },
@@ -307,6 +335,20 @@
           "url": "https://github.com/auraofintelligence/straddie-capsule-surge-lab",
           "description": "A site-neutral inland capsule-hotel concept combining accommodation, health-surge logistics, civic simulation and shared computing on Minjerribah. It includes value and funding scenarios, compute questions and local Markdown planning builders.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC11",
+          "repoName": "straddie-noticeboard-cloudflare",
+          "title": "Straddie Noticeboard Pilot",
+          "url": "https://snn.readysetco-op.com/",
+          "description": "Follow a notice from a phone to a community screen. Try the practice board, explore island travel information or see how a proposed screen could keep working during an outage.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "straddie-noticeboard-network",
+              "reason": "The original network plan explains how publishers and display sites could share notices."
+            }
+          ]
         }
       ]
     },
@@ -533,7 +575,7 @@
           "repoName": "500-Queens-VC-2026",
           "title": "500 Queens Venture Capital",
           "url": "https://github.com/auraofintelligence/500-Queens-VC-2026",
-          "description": "A women’s enterprise and leadership proposal for developing CEOs and decision-makers. It brings together AI Queen profiles, enterprise guides, startup suggestions, source readers and private planning tools.",
+          "description": "Explore Luke’s proposal for women to lead investment decisions, run companies and develop a film universe. Browse the 500 Queens profiles or see how the idea could take shape at Queen’s Wharf in Brisbane.",
           "adjacentProjects": []
         },
         {
@@ -575,6 +617,20 @@
           "url": "https://github.com/auraofintelligence/JRA-Product-Engine-Plan",
           "description": "A Joyful Responsible Abundance product workbench connecting ideas, samples, people, costs, offers, marketing, sales planning and continued use. Its case studies and editable planning tools link creation with community participation and circular use.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC20",
+          "repoName": "500-queens-wharf",
+          "title": "500 Queens at Queen’s Wharf",
+          "url": "https://500queens.xyz/queens-australia.html",
+          "description": "Light up a Brisbane skyline with 500 lights. Change the number of contributors and explore how much of a proposed Queen’s Wharf purchase they could cover. The purchase is hypothetical.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "500-Queens-VC-2026",
+              "reason": "The wider 500 Queens proposal explores women’s leadership in investment, enterprise and creative work."
+            }
+          ]
         }
       ]
     },
@@ -622,6 +678,34 @@
           "url": "https://github.com/auraofintelligence/aura-ecosystem",
           "description": "A public index of Aura of Intelligence ventures, community ideas and civilisation-scale proposals. It groups the collection across foundations and governance, venture capital, commercial and place-based ventures, and larger infrastructure.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC19",
+          "repoName": "aura-genesis-observer-studio",
+          "title": "Aura Genesis Observer Studio",
+          "url": "https://auraofintelligence.github.io/aura-genesis-observer-studio/",
+          "description": "Map a pattern in your experience, look at it from different perspectives and revise it. Explore how those observations could inform a lesson, document or website.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "aura-genesis-geode-atlas",
+              "reason": "The Genesis project introduces the patterns and perspectives used in the studio."
+            }
+          ]
+        },
+        {
+          "id": "DEC21",
+          "repoName": "auraofintelligence.github.io",
+          "title": "Aura of Intelligence",
+          "url": "https://auraofintelligence.github.io/",
+          "description": "Choose a pathway into Luke’s work on personal technology. Try the Aura Builder, explore a mind palace or follow a short course on creating your own tools.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "aura-ecosystem",
+              "reason": "The ecosystem index groups the ventures and community projects connected with Aura."
+            }
+          ]
         }
       ]
     },
@@ -814,6 +898,20 @@
           "description": "Explore Luke’s invitation to universities and groups to learn together on Minjerribah. Browse possible visits, local projects and gathering formats, then put together an enquiry. This earlier web edition is separate from the December manuscript.",
           "added": "2026-12-21",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC14",
+          "repoName": "Coimas-Opportunity-Engine",
+          "title": "Coimas Opportunity Engine",
+          "url": "https://auraofintelligence.github.io/Coimas-Opportunity-Engine/",
+          "description": "Match a project with places to investigate. Compare country information, follow the sources and see which eligibility questions are still open before approaching a potential partner.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "world-travel-patterns",
+              "reason": "World Travel Patterns provides country information and sources for the comparisons."
+            }
+          ]
         }
       ]
     },
@@ -886,6 +984,20 @@
           "description": "Luke Nathan Hayes’s December 2026 working manuscript, version 37, asks who gets to shape the systems we use. It brings practical skills, creative work and university research together. Read the illustrated PDF or comment on the Google document.",
           "added": "2026-12-21",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC15",
+          "repoName": "document-timeline-experiment",
+          "title": "Document Genealogy",
+          "url": "https://auraofintelligence.github.io/document-timeline-experiment/",
+          "description": "Trace a document through its editions, citations and appearances in other projects. Compare the date on a document with the date it was added to a repository.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "project-atlas",
+              "reason": "Project Atlas follows the repositories. Document Genealogy follows the documents between them."
+            }
+          ]
         }
       ]
     },
@@ -941,6 +1053,29 @@
           "url": "https://github.com/auraofintelligence/UNGA81-Luke-Hayes",
           "description": "Luke’s independent UNGA81 contribution, A Fair Go in the Age of Intelligence. It connects Joyful Responsible Abundance with shared capability, livelihoods and time, personal and civic intelligence, and Global Association for Joyful Responsible Abundance on Earth (GAJRA Earth).",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC13",
+          "repoName": "gamify-democracy",
+          "title": "Gamify Democracy",
+          "url": "https://gamifydemocracy.com/",
+          "description": "Start with an everyday concern such as a household bill. Trace the rules behind it, find who can change them and see how residents could make a case together.",
+          "added": "2026-12-21",
+          "adjacentProjects": []
+        },
+        {
+          "id": "DEC22",
+          "repoName": "p4a-funding",
+          "title": "P4A Funding",
+          "url": "https://p4a-funding.pages.dev/",
+          "description": "Explore the Purple Party for Australia’s examples of what a local office, mobile office or public event could cost. Follow the political funding sources and try different assumptions.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "p4a-xyz-cinema",
+              "reason": "The wider project sets out the party proposal and its public questions."
+            }
+          ]
         }
       ]
     },
@@ -996,6 +1131,62 @@
           "url": "https://github.com/auraofintelligence/aura-direct-hardware",
           "description": "Research into local-first hardware, custom silicon and a decentralised compute commons for Aura of Intelligence. Its pathways span XR wearables, food computers, industrial processing, place-aware infrastructure, agent design and a wider Space Web.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC09",
+          "repoName": "alpha-infinity",
+          "title": "Alpha Infinity Foundation",
+          "url": "https://alphainfinityfoundation.com/",
+          "description": "Who gets to show a film when one person made it, a co-op provided the equipment and someone else funded it? Follow that question through Luke’s proposal for sharing responsibility while keeping people in control of their work.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "joyful-responsible-abundance",
+              "reason": "The Foundation explores who could look after the shared work behind Joyful Responsible Abundance."
+            }
+          ]
+        },
+        {
+          "id": "DEC16",
+          "repoName": "missing-middle-infrastructure",
+          "title": "Missing Middle Infrastructure",
+          "url": "https://missing-middle-infrastructure.auraofintelligence.workers.dev/",
+          "description": "How could a town install and run its own computing equipment? Follow the proposed steps from choosing a site and finding installers to reusing heat and handing over to a local co-op.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "installing-the-missing-middle",
+              "reason": "The original proposal explains why locally owned computing, useful heat and shared training could work together."
+            }
+          ]
+        },
+        {
+          "id": "DEC17",
+          "repoName": "missing-middle-financing",
+          "title": "Missing Middle Financing",
+          "url": "https://missing-middle-financing.auraofintelligence.workers.dev/",
+          "description": "Change the assumptions for a community computing site. See how staffing, training, equipment and energy costs affect the funding a local group would need.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "missing-middle-infrastructure",
+              "reason": "The delivery proposal sets out what a local site would need to install and run."
+            }
+          ]
+        },
+        {
+          "id": "DEC18",
+          "repoName": "missing-middle-command-centre-demo",
+          "title": "Missing Middle Project Demo",
+          "url": "https://missing-middle-command-centre-demo.auraofintelligence.workers.dev/",
+          "description": "Follow a fictional site from postcode research to local management. See how a team could track site decisions, funding, installation and a handover to a co-op.",
+          "added": "2026-12-21",
+          "adjacentProjects": [
+            {
+              "repoName": "missing-middle-financing",
+              "reason": "The financing tool lets readers change the figures behind a proposed project."
+            }
+          ]
         }
       ]
     },

@@ -39,7 +39,7 @@ These introductions describe the source projects. The Redlands proposal above ex
 
 - **[Ready Sustainable Employment and Training Cooperative (Ready SET Co-op) Trust Hub](https://auraofintelligence.github.io/ready-set-co-op-trust-hub/)**. A public concept for Ready Sustainable Employment and Training Cooperative (Ready SET Co-op) covering co-working, shared equipment, training, local media and trust-building. Its 9 Ballow Road proposal at Dunwich / Gumpi concerns a building Luke identifies as still vacant. The Trust Hub has not been established.
 
-- **[500 Queens Venture Capital](https://auraofintelligence.github.io/500-Queens-VC-2026/)**. A women’s enterprise and leadership proposal for developing CEOs and decision-makers. It brings together AI Queen profiles, enterprise guides, startup suggestions, source readers and private planning tools.
+- **[500 Queens Venture Capital](https://500queens.xyz/)**. Explore Luke’s proposal for women to lead investment decisions, run companies and develop a film universe. Browse the 500 Queens profiles or see how the idea could take shape at Queen’s Wharf in Brisbane.
 
 - **[Aura Teacher Training](https://auraofintelligence.github.io/aura-teacher-training/)**. A sixty-day adult learning progression connecting personal Aura development, self-understanding, critical and ethical AI use, and teaching. Daily readings and studio guides include practical making, teach-back, evidence and learning portfolios.
 

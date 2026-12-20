@@ -28,7 +28,7 @@ These introductions describe the source projects. The Redlands proposal above ex
 
 - **[i C. infinity Music Universe](https://auraofintelligence.github.io/i-C-infinity-music-universe/)**. The i C. infinity artist catalogue and creative studio, bringing together albums, songs, lyrics, video and their wider narrative worlds. Its studio tools support listening, storyboards, video briefs, production shots, distribution planning and handoffs.
 
-- **[500 Queens Venture Capital](https://auraofintelligence.github.io/500-Queens-VC-2026/)**. A women’s enterprise and leadership proposal for developing CEOs and decision-makers. It brings together AI Queen profiles, enterprise guides, startup suggestions, source readers and private planning tools.
+- **[500 Queens Venture Capital](https://500queens.xyz/)**. Explore Luke’s proposal for women to lead investment decisions, run companies and develop a film universe. Browse the 500 Queens profiles or see how the idea could take shape at Queen’s Wharf in Brisbane.
 
 ## Luke’s personal leadership example
 
