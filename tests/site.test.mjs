@@ -71,8 +71,8 @@ test('public copy has no em dashes, exposed campaign email or tracking scripts',
 test('all visual projects have reviewed descriptions and existing credited rasters, with private notes excluded',async()=>{
  const content=JSON.parse(await read('data/visual-content.json')),images=JSON.parse(await read('data/project-images.json'));
  const excluded=JSON.parse(await read('data/public-project-exclusions.json')).excludedRepos;
- const projects=content.groups.flatMap(g=>g.projects);assert.equal(projects.length,111);assert.equal(content.options.length,52);
- assert.equal(new Set(projects.map(p=>p.repoName)).size,111);
+ const projects=content.groups.flatMap(g=>g.projects);assert.equal(projects.length,119);assert.equal(content.options.length,52);
+ assert.equal(new Set(projects.map(p=>p.repoName)).size,119);
  for(const repo of ['straddie-twins','straddie-digital-twin-explainer'])assert.ok(projects.some(p=>p.repoName===repo));
  for(const repo of excluded){assert.ok(!projects.some(p=>p.repoName===repo));for(const p of projects)assert.ok(!p.adjacentProjects.some(a=>a.repoName===repo));}
  for(const p of projects)assert.ok(!excluded.includes(p.repoName));
@@ -219,4 +219,21 @@ test('music broadcasting resources request evidenced track-level logs without cl
  assert.equal(csv.trim().split(/\r?\n/).length,1,'Template must not invent broadcasts');
  for(const field of ['title','broadcastDate','localTime','timeZone','evidenceReference','arrangement'])assert.ok(csv.includes(field));
  assert.match(await read('public/assets/visual.js'),/reason==='music-airplay'/);
+});
+
+test('December projects, manuscript options and the dated count are discoverable', async()=>{
+ const home=await read('dist/index.html'),projects=await read('dist/projects.html');
+ const book=await read('dist/projects/choosing-infinity-v37.html');
+ assert.equal((projects.match(/data-recent="true"/g)||[]).length,8);
+ assert.ok(projects.includes('id="recent-projects"'));
+ for(const html of [home,book]){
+  assert.match(html,/downloads\/choosing-infinity-v37\.pdf/);
+  assert.match(html,/docs\.google\.com\/document\/d\/1l9vQrn1lDl9m78WLr1xpNr0r7wx23u6g/);
+ }
+ assert.equal((await readFile(path.join(dist,'downloads/choosing-infinity-v37.pdf'))).subarray(0,5).toString(),'%PDF-');
+ assert.match(home,/Redlands_draft_ES2026-2031\/council-review.html/);
+ for(const html of [home,await read('dist/reporting.html')]){
+  assert.match(html,/1.09 pm on 18 December/);
+  assert.match(html,/results\.elections\.qld\.gov\.au\/RCCMayor2026\/059\/preference/);
+ }
 });

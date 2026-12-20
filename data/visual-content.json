@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11",
+  "updated": "2026-12-21",
   "groups": [
     {
       "id": "redlands-council-information",
@@ -11,7 +11,7 @@
           "repoName": "Redlands_draft_ES2026-2031",
           "title": "Redlands Coast Intelligence",
           "url": "https://github.com/auraofintelligence/Redlands_draft_ES2026-2031",
-          "description": "An independent Redlands Coast dashboard with dated population, economy, household-cost, island, project and council-budget information. It links directly to council minutes, agendas, budgets, financial reports, live meetings and recordings.",
+          "description": "Find local data, council budgets, meeting minutes and recordings. The December guide to Deloitte’s review explains how Redland City Council delivers 30 services, what changes it is considering and how residents can check progress.",
           "adjacentProjects": []
         }
       ]
@@ -92,6 +92,15 @@
           "url": "https://github.com/auraofintelligence/amity-point",
           "description": "An interactive strategy presentation for a sand-sports and screen-culture destination at Amity Point. It combines sports and festival activity ideas, an illustrated AI film-crew concept, stakeholder questions and a staged planning presentation.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC03",
+          "repoName": "Sandy-Sports-Club",
+          "title": "Sandy Sports Club",
+          "url": "https://github.com/auraofintelligence/Sandy-Sports-Club",
+          "description": "Explore a digital clubhouse for a proposed three-town sports club on Minjerribah. Browse mixed beach volleyball, other sports and possible venues. The club, its membership and the illustrated facilities are still proposals.",
+          "added": "2026-12-21",
+          "adjacentProjects": []
         }
       ]
     },
@@ -162,6 +171,15 @@
           "title": "Straddie Night Market Lab",
           "url": "https://github.com/auraofintelligence/straddie-night-market-lab",
           "description": "A market-onboarding workbench for Straddie stallholders, artists, food providers, venues, organisers and helpers. It collects offers and site requirements, separates private follow-up from public listings, and includes transport and visitor-planning information.",
+          "adjacentProjects": []
+        },
+        {
+          "id": "DEC07",
+          "repoName": "Amity-Cinema-Circle",
+          "title": "Amity Cinema Circle",
+          "url": "https://github.com/auraofintelligence/Amity-Cinema-Circle",
+          "description": "Try a demonstration of planning an outdoor film night in Amity. An organiser can invite different groups of friends, collect replies and coordinate shared food. The example evenings are part of the demo.",
+          "added": "2026-12-21",
           "adjacentProjects": []
         }
       ]
@@ -240,6 +258,15 @@
           "title": "Straddie Tip Loop Lab",
           "url": "https://github.com/auraofintelligence/straddie-tip-loop-lab",
           "description": "A local materials-recovery and recycling planning lab for Minjerribah. It explores material streams, pre-disposal recovery, reuse, repair, microfactory tools and governance for keeping useful material and practical skills on the island.",
+          "adjacentProjects": []
+        },
+        {
+          "id": "DEC01",
+          "repoName": "Right-to-repair",
+          "title": "Right to Repair",
+          "url": "https://github.com/auraofintelligence/Right-to-repair",
+          "description": "Explore a proposed electronics workshop on Minjerribah. Try a floor plan, follow the training pathway or plan a community noticeboard using a retired computer and monitor. The workshop has no confirmed site, funding or repair intake.",
+          "added": "2026-12-21",
           "adjacentProjects": []
         }
       ]
@@ -384,6 +411,15 @@
           "title": "Scan to Twin",
           "url": "https://github.com/auraofintelligence/straddie-digital-twin-explainer",
           "description": "A plain-English guide to developing community-owned digital twins of Minjerribah from phone scans. It explains capture-to-drawing, island modelling, nested twins and the surrounding governance and shared-computing questions.",
+          "adjacentProjects": []
+        },
+        {
+          "id": "DEC02",
+          "repoName": "sandworm-island-infrastructure",
+          "title": "Sandworm Island Infrastructure",
+          "url": "https://github.com/auraofintelligence/sandworm-island-infrastructure",
+          "description": "Take a virtual journey through proposed transport links and shared spaces for Minjerribah and the Southern Moreton Bay Islands. The maps and three-dimensional scenes invite discussion with Quandamooka rights holders, residents and specialists. Routes and facilities remain proposals.",
+          "added": "2026-12-21",
           "adjacentProjects": []
         }
       ]
@@ -668,6 +704,24 @@
           "url": "https://github.com/auraofintelligence/straddie-headline-open-mic",
           "description": "A daily board of funny English-language news headlines paired with planning for a possible Straddie comedy open-mic night. It offers a searchable headline list, dated archives, feed-selection notes and an open-mic format.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC04",
+          "repoName": "carnival-of-opportunities",
+          "title": "Carnival of Opportunities",
+          "url": "https://github.com/auraofintelligence/carnival-of-opportunities",
+          "description": "Spin a wheel, pick a mystery door or try one of 16 short games. The results lead to projects and prompts. The workshop lets you make a game with your own choices.",
+          "added": "2026-12-21",
+          "adjacentProjects": []
+        },
+        {
+          "id": "DEC06",
+          "repoName": "sprite-and-image-library",
+          "title": "Sprite & Image Library",
+          "url": "https://github.com/auraofintelligence/sprite-and-image-library",
+          "description": "Search artwork by subject or project. Open a character or object to see the full sheet, where it appears, the original credit and the terms for using it.",
+          "added": "2026-12-21",
+          "adjacentProjects": []
         }
       ]
     },
@@ -746,6 +800,15 @@
           "url": "https://github.com/auraofintelligence/outreach-cms",
           "description": "The Worldwide Contact System: a workbench for discovering routes into places and communities, connecting projects to local interests and preparing introductions. Public reference material and invitation tools sit alongside separately controlled private contact records and next actions.",
           "adjacentProjects": []
+        },
+        {
+          "id": "DEC05",
+          "repoName": "meet-me-on-straddie",
+          "title": "Meet Me on Straddie",
+          "url": "https://github.com/auraofintelligence/meet-me-on-straddie",
+          "description": "Explore Luke’s invitation to universities and groups to learn together on Minjerribah. Browse possible visits, local projects and gathering formats, then put together an enquiry. This earlier web edition is separate from the December manuscript.",
+          "added": "2026-12-21",
+          "adjacentProjects": []
         }
       ]
     },
@@ -808,6 +871,15 @@
           "title": "Strange but True",
           "url": "https://github.com/auraofintelligence/strange-but-true",
           "description": "Luke's Minjerribah public doorway for practical technology and AI help, event and media support, grants, civic ideas, creative downloads and the Community Ledger. It keeps paid-work trails and voluntary C-Hours as separate pathways.",
+          "adjacentProjects": []
+        },
+        {
+          "id": "DEC08",
+          "repoName": "choosing-infinity-v37",
+          "title": "Choosing Infinity: A Fair Go in the Age of Superintelligence",
+          "url": "https://docs.google.com/document/d/1l9vQrn1lDl9m78WLr1xpNr0r7wx23u6g/edit?usp=drive_link&rtpof=true&sd=true",
+          "description": "Luke Nathan Hayes’s December 2026 working manuscript, version 37, asks who gets to shape the systems we use. It brings practical skills, creative work and university research together. Read the illustrated PDF or comment on the Google document.",
+          "added": "2026-12-21",
           "adjacentProjects": []
         }
       ]

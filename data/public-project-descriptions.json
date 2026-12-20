@@ -1,14 +1,62 @@
 {
   "Redlands_draft_ES2026-2031": {
     "title": "Redlands Coast Intelligence",
-    "description": "An independent Redlands Coast dashboard with dated population, economy, household-cost, island, project and council-budget information. It links directly to council minutes, agendas, budgets, financial reports, live meetings and recordings.",
+    "description": "Find local data, council budgets, meeting minutes and recordings. The December guide to Deloitte’s review explains how Redland City Council delivers 30 services, what changes it is considering and how residents can check progress.",
     "source": "https://auraofintelligence.github.io/Redlands_draft_ES2026-2031/",
-    "checked": "2026-11-09"
+    "checked": "2026-12-21"
   },
   "ready-set-co-op-trust-hub": {
     "description": "A public concept for Ready Sustainable Employment and Training Cooperative (Ready SET Co-op) covering co-working, shared equipment, training, local media and trust-building. Its 9 Ballow Road proposal at Dunwich / Gumpi concerns a building Luke identifies as still vacant. The Trust Hub has not been established."
   },
   "aura-civic-establishment": {
     "description": "A developing civic-use offering for 433 Logan Road, Stones Corner, Brisbane, responding to the QPS vacant-premises lease controversy. Its purpose is to support public safety and crime prevention through learning, mentoring, culture, enterprise, practical help and community participation. Adjacent project: the proposed Ready Sustainable Employment and Training Cooperative (Ready SET Co-op) Trust Hub at the still-vacant 9 Ballow Road building on Minjerribah. Other potential Redlands sites remain unspecified."
+  },
+  "Right-to-repair": {
+    "title": "Right to Repair",
+    "description": "Explore a proposed electronics workshop on Minjerribah. Try a floor plan, follow the training pathway or plan a community noticeboard using a retired computer and monitor. The workshop has no confirmed site, funding or repair intake.",
+    "source": "https://auraofintelligence.github.io/Right-to-repair/",
+    "checked": "2026-12-21"
+  },
+  "sandworm-island-infrastructure": {
+    "title": "Sandworm Island Infrastructure",
+    "description": "Take a virtual journey through proposed transport links and shared spaces for Minjerribah and the Southern Moreton Bay Islands. The maps and three-dimensional scenes invite discussion with Quandamooka rights holders, residents and specialists. Routes and facilities remain proposals.",
+    "source": "https://sandworm-subterranean-systems.auraofintelligence.workers.dev/island-tour",
+    "checked": "2026-12-21"
+  },
+  "Sandy-Sports-Club": {
+    "title": "Sandy Sports Club",
+    "description": "Explore a digital clubhouse for a proposed three-town sports club on Minjerribah. Browse mixed beach volleyball, other sports and possible venues. The club, its membership and the illustrated facilities are still proposals.",
+    "source": "https://sandysportsclub.com/",
+    "checked": "2026-12-21"
+  },
+  "carnival-of-opportunities": {
+    "title": "Carnival of Opportunities",
+    "description": "Spin a wheel, pick a mystery door or try one of 16 short games. The results lead to projects and prompts. The workshop lets you make a game with your own choices.",
+    "source": "https://auraofintelligence.github.io/carnival-of-opportunities/",
+    "checked": "2026-12-21"
+  },
+  "meet-me-on-straddie": {
+    "title": "Meet Me on Straddie",
+    "description": "Explore Luke’s invitation to universities and groups to learn together on Minjerribah. Browse possible visits, local projects and gathering formats, then put together an enquiry. This earlier web edition is separate from the December manuscript.",
+    "source": "https://meetmeonstraddie.strangebuttrue.xyz/",
+    "checked": "2026-12-21"
+  },
+  "sprite-and-image-library": {
+    "title": "Sprite & Image Library",
+    "description": "Search artwork by subject or project. Open a character or object to see the full sheet, where it appears, the original credit and the terms for using it.",
+    "source": "https://auraofintelligence.github.io/sprite-and-image-library/",
+    "checked": "2026-12-21"
+  },
+  "Amity-Cinema-Circle": {
+    "title": "Amity Cinema Circle",
+    "description": "Try a demonstration of planning an outdoor film night in Amity. An organiser can invite different groups of friends, collect replies and coordinate shared food. The example evenings are part of the demo.",
+    "source": "https://auraofintelligence.github.io/Amity-Cinema-Circle/",
+    "checked": "2026-12-21"
+  },
+  "choosing-infinity-v37": {
+    "title": "Choosing Infinity: A Fair Go in the Age of Superintelligence",
+    "description": "Luke Nathan Hayes’s December 2026 working manuscript, version 37, asks who gets to shape the systems we use. It brings practical skills, creative work and university research together. Read the illustrated PDF or comment on the Google document.",
+    "source": "https://docs.google.com/document/d/1l9vQrn1lDl9m78WLr1xpNr0r7wx23u6g/edit?usp=drive_link&rtpof=true&sd=true",
+    "checked": "2026-12-21"
   }
 }
